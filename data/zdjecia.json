@@ -1258,6 +1258,20 @@
       "wersja": "182fb4dc6b",
       "miniatura": "data/miniatury/foto92_bfk.jpg?v=182fb4dc6b",
       "podglad": "data/podglady/foto92_bfk.jpg?v=182fb4dc6b"
+    },
+    {
+      "id": "foto94",
+      "plik": "zdjecia/foto94_fb.jpeg",
+      "tagi": [
+        "f",
+        "b"
+      ],
+      "opis": "AI Van Damme (i AI Skolim) reklamujący hot-got w każdej Żabce…",
+      "lat": 52.250661,
+      "lon": 20.976878,
+      "wersja": "55d6a1054e",
+      "miniatura": "data/miniatury/foto94_fb.jpg?v=55d6a1054e",
+      "podglad": "data/podglady/foto94_fb.jpg?v=55d6a1054e"
     }
   ],
   "bez_gps": []
