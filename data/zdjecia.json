@@ -1181,6 +1181,83 @@
       "wersja": "46456e20cd",
       "miniatura": "data/miniatury/foto87_gek.jpg?v=46456e20cd",
       "podglad": "data/podglady/foto87_gek.jpg?v=46456e20cd"
+    },
+    {
+      "id": "foto88",
+      "plik": "zdjecia/foto88_ji.jpeg",
+      "tagi": [
+        "j",
+        "i"
+      ],
+      "opis": "Zniszczony kontener na odzież używaną na Nagórskiego…:)",
+      "lat": 52.2249,
+      "lon": 21.0902,
+      "data": "2026-11-26",
+      "wersja": "fc40e9bf69",
+      "miniatura": "data/miniatury/foto88_ji.jpg?v=fc40e9bf69",
+      "podglad": "data/podglady/foto88_ji.jpg?v=fc40e9bf69"
+    },
+    {
+      "id": "foto89",
+      "plik": "zdjecia/foto89_kf.jpeg",
+      "tagi": [
+        "k",
+        "f"
+      ],
+      "opis": "Ktoś na Pradze zdecydowanie chce “party”XD",
+      "lat": 52.256381,
+      "lon": 21.03535,
+      "data": "2026-12-10",
+      "wersja": "38e3025a57",
+      "miniatura": "data/miniatury/foto89_kf.jpg?v=38e3025a57",
+      "podglad": "data/podglady/foto89_kf.jpg?v=38e3025a57"
+    },
+    {
+      "id": "foto90",
+      "plik": "zdjecia/foto90_fb.jpeg",
+      "tagi": [
+        "f",
+        "b"
+      ],
+      "opis": "Duże kępki czyichś włosów tuż przy wejściu do holu, obok windy💀 (Nagórskiego 5)",
+      "lat": 52.224633,
+      "lon": 21.089753,
+      "data": "2026-11-26",
+      "wersja": "3f9ed0a217",
+      "miniatura": "data/miniatury/foto90_fb.jpg?v=3f9ed0a217",
+      "podglad": "data/podglady/foto90_fb.jpg?v=3f9ed0a217"
+    },
+    {
+      "id": "foto91",
+      "plik": "zdjecia/foto91_bhc.jpeg",
+      "tagi": [
+        "b",
+        "h",
+        "c"
+      ],
+      "opis": "Wiewiórka (+ roślinność ruderalna i śmieci) tuż obok wydziału Rzeźby/Sztuki Mediów ASP:3",
+      "lat": 52.251939,
+      "lon": 20.975336,
+      "data": "2026-11-17",
+      "wersja": "ac2d2d82f2",
+      "miniatura": "data/miniatury/foto91_bhc.jpg?v=ac2d2d82f2",
+      "podglad": "data/podglady/foto91_bhc.jpg?v=ac2d2d82f2"
+    },
+    {
+      "id": "foto92",
+      "plik": "zdjecia/foto92_bfk.jpeg",
+      "tagi": [
+        "b",
+        "f",
+        "k"
+      ],
+      "opis": "“Era robaka epoka ślimaka” na Moście Siekierkowskim🙃",
+      "lat": 52.216658,
+      "lon": 21.095936,
+      "data": "2026-12-10",
+      "wersja": "182fb4dc6b",
+      "miniatura": "data/miniatury/foto92_bfk.jpg?v=182fb4dc6b",
+      "podglad": "data/podglady/foto92_bfk.jpg?v=182fb4dc6b"
     }
   ],
   "bez_gps": []
