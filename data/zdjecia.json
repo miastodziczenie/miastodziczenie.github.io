@@ -1002,6 +1002,185 @@
       "wersja": "3b19f55e24",
       "miniatura": "data/miniatury/foto70_ecb.jpg?v=3b19f55e24",
       "podglad": "data/podglady/foto70_ecb.jpg?v=3b19f55e24"
+    },
+    {
+      "id": "foto71",
+      "plik": "zdjecia/foto71_bk.jpeg",
+      "tagi": [
+        "b",
+        "k"
+      ],
+      "opis": "",
+      "lat": 52.204886,
+      "lon": 21.018828,
+      "data": "2026-11-14",
+      "wersja": "7de7e4bcd0",
+      "miniatura": "data/miniatury/foto71_bk.jpg?v=7de7e4bcd0",
+      "podglad": "data/podglady/foto71_bk.jpg?v=7de7e4bcd0"
+    },
+    {
+      "id": "foto72",
+      "plik": "zdjecia/foto72_hg.jpeg",
+      "tagi": [
+        "h",
+        "g"
+      ],
+      "opis": "",
+      "lat": 52.205497,
+      "lon": 21.015667,
+      "data": "2026-11-14",
+      "wersja": "fea8bb7a9c",
+      "miniatura": "data/miniatury/foto72_hg.jpg?v=fea8bb7a9c",
+      "podglad": "data/podglady/foto72_hg.jpg?v=fea8bb7a9c"
+    },
+    {
+      "id": "foto73",
+      "plik": "zdjecia/foto73_ld.jpeg",
+      "tagi": [
+        "l",
+        "d"
+      ],
+      "opis": "",
+      "lat": 52.204761,
+      "lon": 21.018058,
+      "data": "2026-11-14",
+      "wersja": "89d9468a1a",
+      "miniatura": "data/miniatury/foto73_ld.jpg?v=89d9468a1a",
+      "podglad": "data/podglady/foto73_ld.jpg?v=89d9468a1a"
+    },
+    {
+      "id": "foto77",
+      "plik": "zdjecia/foto77_g.jpeg",
+      "tagi": [
+        "g"
+      ],
+      "opis": "Ruiny dyżurki Transatlantyckiej Centrali Radiotelegraficznej w Lesie Bemowskim",
+      "lat": 52.252658,
+      "lon": 20.866675,
+      "data": "2026-08-08",
+      "wersja": "620104fc97",
+      "miniatura": "data/miniatury/foto77_g.jpg?v=620104fc97",
+      "podglad": "data/podglady/foto77_g.jpg?v=620104fc97"
+    },
+    {
+      "id": "foto78",
+      "plik": "zdjecia/foto78_g.jpeg",
+      "tagi": [
+        "g"
+      ],
+      "opis": "Zarośnięty stadion lekkoatletyczny Skra",
+      "lat": 52.214292,
+      "lon": 20.992886,
+      "data": "2025-05-25",
+      "wersja": "099b7662db",
+      "miniatura": "data/miniatury/foto78_g.jpg?v=099b7662db",
+      "podglad": "data/podglady/foto78_g.jpg?v=099b7662db"
+    },
+    {
+      "id": "foto79",
+      "plik": "zdjecia/foto79_e.jpeg",
+      "tagi": [
+        "e"
+      ],
+      "opis": "Zakole Wawerskie",
+      "lat": 52.231128,
+      "lon": 21.115497,
+      "data": "2023-09-20",
+      "wersja": "253650a71c",
+      "miniatura": "data/miniatury/foto79_e.jpg?v=253650a71c",
+      "podglad": "data/podglady/foto79_e.jpg?v=253650a71c"
+    },
+    {
+      "id": "foto80",
+      "plik": "zdjecia/foto80_h.jpeg",
+      "tagi": [
+        "h"
+      ],
+      "opis": "Wysypisko śmieci Radiowo",
+      "lat": 52.277592,
+      "lon": 20.874828,
+      "data": "2026-08-08",
+      "wersja": "4216bffbc9",
+      "miniatura": "data/miniatury/foto80_h.jpg?v=4216bffbc9",
+      "podglad": "data/podglady/foto80_h.jpg?v=4216bffbc9"
+    },
+    {
+      "id": "foto81",
+      "plik": "zdjecia/foto81_e.jpeg",
+      "tagi": [
+        "e"
+      ],
+      "opis": "",
+      "lat": 52.175756,
+      "lon": 21.127131,
+      "data": "2024-05-24",
+      "wersja": "c4373baa25",
+      "miniatura": "data/miniatury/foto81_e.jpg?v=c4373baa25",
+      "podglad": "data/podglady/foto81_e.jpg?v=c4373baa25"
+    },
+    {
+      "id": "foto82",
+      "plik": "zdjecia/foto82_kge.jpeg",
+      "tagi": [
+        "k",
+        "g",
+        "e"
+      ],
+      "opis": "",
+      "lat": 52.2058,
+      "lon": 21.0195,
+      "data": "2026-11-16",
+      "wersja": "abc9fe4081",
+      "miniatura": "data/miniatury/foto82_kge.jpg?v=abc9fe4081",
+      "podglad": "data/podglady/foto82_kge.jpg?v=abc9fe4081"
+    },
+    {
+      "id": "foto83",
+      "plik": "zdjecia/foto83_bjd.jpeg",
+      "tagi": [
+        "b",
+        "j",
+        "d"
+      ],
+      "opis": "",
+      "lat": 52.206378,
+      "lon": 21.020025,
+      "data": "2026-11-16",
+      "wersja": "6d1d58ed93",
+      "miniatura": "data/miniatury/foto83_bjd.jpg?v=6d1d58ed93",
+      "podglad": "data/podglady/foto83_bjd.jpg?v=6d1d58ed93"
+    },
+    {
+      "id": "foto84",
+      "plik": "zdjecia/foto84_jdl.jpeg",
+      "tagi": [
+        "j",
+        "d",
+        "l"
+      ],
+      "opis": "",
+      "lat": 52.205025,
+      "lon": 21.021014,
+      "data": "2026-11-16",
+      "wersja": "c9908e66e9",
+      "miniatura": "data/miniatury/foto84_jdl.jpg?v=c9908e66e9",
+      "podglad": "data/podglady/foto84_jdl.jpg?v=c9908e66e9"
+    },
+    {
+      "id": "foto87",
+      "plik": "zdjecia/foto87_gek.jpeg",
+      "tagi": [
+        "g",
+        "e",
+        "k"
+      ],
+      "opis": "",
+      "lat": 52.205925,
+      "lon": 21.018078,
+      "data": "2026-11-16",
+      "wersja": "46456e20cd",
+      "miniatura": "data/miniatury/foto87_gek.jpg?v=46456e20cd",
+      "podglad": "data/podglady/foto87_gek.jpg?v=46456e20cd"
     }
   ],
   "bez_gps": []
